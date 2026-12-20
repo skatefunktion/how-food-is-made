@@ -1,4 +1,14 @@
-# 수제버거 파일럿 — v3 (생산 타임라인 추가)
+# 음식이 만들어지는 과정
+
+## 수제버거 완성판 — 한국어 클레이 애니메이션
+
+수제버거가 재료 생산부터 완성되기까지의 과정을 담은 72초 영상입니다(1080×1080, 24fps).
+렌더러와 에셋은 [클레이 에피소드 폴더](video-pipeline/pilot/burger/clay/)에 있습니다.
+Python과 FFmpeg를 준비하고, [렌더링 안내](video-pipeline/pilot/burger/clay/README.md#rebuild-and-qc)에 따라 지정된 원본 영상으로
+`restyle-reference.py`의 `prepare`, `render`와 `lesson-ending.py`를 순서대로 실행하면 `kevin-burger-clay-ko-72s.mp4`가 생성됩니다.
+원본과 완성 MP4는 Git에 포함하지 않습니다.
+
+## 이전 버전: 수제버거 파일럿 v3
 
 "한국 수제버거가 만들어지는 과정" 57초 코드 기반 애니메이션 파일럿.
 Kevin Ngo(@kevin_t_ngo) "How burgers are made" 방식: AI 영상 생성이 아니라
