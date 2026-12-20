@@ -3,10 +3,21 @@
 ## 수제버거 완성판 — 한국어 클레이 애니메이션
 
 수제버거가 재료 생산부터 완성되기까지의 과정을 담은 72초 영상입니다(1080×1080, 24fps).
+
+[![수제버거 클레이 애니메이션 5초 미리보기](docs/media/burger-clay-preview.gif)](docs/media/kevin-burger-clay-ko-72s.mp4)
+
+[**▶ 전체 영상 보기**](docs/media/kevin-burger-clay-ko-72s.mp4)
+
+### 장면 스냅샷
+
+[![수제버거 영상의 24개 장면과 엔딩 스냅샷](docs/media/burger-clay-snapshots.webp)](docs/media/burger-clay-snapshots.webp)
+
+### 렌더링
+
 렌더러와 에셋은 [클레이 에피소드 폴더](video-pipeline/pilot/burger/clay/)에 있습니다.
 Python과 FFmpeg를 준비하고, [렌더링 안내](video-pipeline/pilot/burger/clay/README.md#rebuild-and-qc)에 따라 지정된 원본 영상으로
 `restyle-reference.py`의 `prepare`, `render`와 `lesson-ending.py`를 순서대로 실행하면 `kevin-burger-clay-ko-72s.mp4`가 생성됩니다.
-원본과 완성 MP4는 Git에 포함하지 않습니다.
+위 링크의 완성 영상은 저장소에 포함되어 있으며, 렌더링에 필요한 원본 영상은 포함되어 있지 않습니다.
 
 ## 이전 버전: 수제버거 파일럿 v3
 
