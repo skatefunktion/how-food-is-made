@@ -13,7 +13,7 @@ system better each week.
 - Code-drawn animation: JavaScript draws every frame. No AI video generation.
 - Proof it works: the burger pilot — "한국 수제버거가 만들어지는 과정",
   57 seconds, 8 scenes, public repo:
-  https://github.com/skatefunktion/suje-burger-pilot
+  https://github.com/skatefunktion/how-food-is-made
 - Pilot structure you must preserve: a `SCENES` array. Each scene is
   `{ dur, cap, draw }` — duration in seconds, caption, and a `draw(t)`
   function where `t` runs 0 to 1. Narration runs about 4–5 Korean
