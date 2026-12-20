@@ -1,0 +1,8 @@
+{
+  "name": "suje-video-pipeline",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/burger-clay.test.mjs" },
+  "dependencies": { "@napi-rs/canvas": "1.2.0" }
+}
