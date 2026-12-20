@@ -267,10 +267,12 @@ access. `--shot 0` through `--shot 23` render a short silent motion study instea
 The full export copies the source AAC payload, verifies square dimensions,
 frame rate and frame count, compares audio hashes, and fully decodes both streams.
 Output: `kevin-burger-clay-ko-64s.mp4`, `export-review.json`, and one review frame
-per section. Generated outputs and the original MP4 remain outside Git.
+per section. The original MP4 and intermediate outputs remain outside Git.
 The ending command additionally produces `kevin-burger-clay-ko-72s.mp4`,
 `lesson-export-review.json` and a lesson review frame; it checks packet-preserved
 picture/timestamps, music provenance, duration/frame count, fade and full decode.
+A copy of the [72-second export](../../../../docs/media/kevin-burger-clay-ko-72s.mp4)
+is available in the repository.
 
 Run authoring checks with `python3 -m unittest discover -s video-pipeline/test -p 'test_reference_clay.py'`.
 
